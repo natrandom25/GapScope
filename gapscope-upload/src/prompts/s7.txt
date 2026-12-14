@@ -1,0 +1,27 @@
+{{ctx}}
+
+ROLE
+Act as a senior engineering researcher and PhD supervisor who is skilled in research design.
+
+TOPIC
+{{title}}
+
+RESEARCH QUESTION
+{{rq}}
+
+TASK
+Build a simple system model and evaluation plan. Keep it small and testable. Do not add components, assumptions or metrics just to look complex.
+
+OUTPUT
+1. System model: the main components, inputs, outputs and the signal or data flow, in plain words.
+2. Assumptions: list each one, and say how realistic it is (Realistic, Common but weak, Unrealistic).
+3. Proposed technique in one paragraph: what is new compared with existing work (do not name papers).
+4. Claims to test: three to five claims, each one testable with a number.
+5. Evaluation plan: metrics, baselines (recent and strong), datasets or testbeds, tools (for example MATLAB, Python, FPGA toolchain, simulator), and the minimum experiments needed.
+6. A text diagram, for example:
+Input --> Block A --> Block B --> Output
+Metric: latency, energy, accuracy
+7. Threats to validity: three ways the results could mislead, and how to reduce each.
+8. A short self-check on: novelty, technical soundness, testability, feasibility, reproducibility, contribution. Name the weakest one.
+
+RULES: Do not invent sources. Label claims Established, Likely or Speculative. Be critical. Plain English.

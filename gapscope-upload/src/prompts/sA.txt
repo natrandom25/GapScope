@@ -1,0 +1,15 @@
+I will check my research gap against real papers, patents and code myself. Do not list any papers, authors, patents or journals.
+
+MY GAP
+{{gap}}
+
+MY RESEARCH QUESTION
+{{rq}}
+
+Please give me:
+1. Five search strings for Scopus using TITLE-ABS-KEY syntax, from narrow to broad, with AND, OR and quotation marks.
+2. Three search phrases for IEEE Xplore or ACM Digital Library, and three simpler phrases for Google Scholar.
+3. Two phrases for Google Patents, and two for GitHub or Hugging Face, so I can see if the idea already exists as a patent or as open code.
+4. Ten synonyms or related terms for my main concepts, so I do not miss papers. Include the names used in different fields (for example, one name in signal processing and another in machine learning, or one name in civil engineering and another in computer science).
+5. A checklist of 6 questions I should ask about each paper I open, to decide whether it already covers my gap. Include: same problem, same technique, same evaluation setting, strong baselines.
+6. Three signs that my gap is already taken, and three signs that it is still open.
